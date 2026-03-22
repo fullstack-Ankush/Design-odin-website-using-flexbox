@@ -1,14 +1,17 @@
+
+
 *{
     margin:0;
     padding:0;
     outline: 2px solid red;
+    font-family: "Roboto", sans-serif;
 }
  .Section-1{
     background-color:#1f2937;
     color: white;
     width: auto;
     height: 500px;
-    padding: 20px;
+    padding: 100px;
     /* display: flex; */
     /* flex-direction: column; */
     
@@ -23,9 +26,18 @@
 .Section-1 .main-content .navbar{
     display: flex;
     justify-content: space-between;
+    margin-bottom: 100px;
     
 }
 
-.Section-1 .main-content .navbar span{
-   
+.hero.imageholder{
+    width:600px;
+    height:300px;
+    background-color: grey;
 }
+.Hero-Content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}   
